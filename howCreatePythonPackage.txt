@@ -1,0 +1,15 @@
+create a folder
+create a __init__.py from where you import all your functions
+create a python file with all your functions 
+
+file1.py 
+> def test():
+>   print("Hello World")
+
+__init__.py
+> from .file1 import * 
+
+from outside: 
+
+> import package as pkg 
+> pkg.test()
